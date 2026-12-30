@@ -1,0 +1,2 @@
+# No instalar versiones publicadas hace menos de 24 horas (en minutos).
+minimumReleaseAge: 1440

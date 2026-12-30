@@ -18,6 +18,8 @@ Es una aplicación simple pero práctica, que permite a los usuarios ver cuánto
 
 ## Instalación ⚙️
 
+Necesitas [Node.js](https://nodejs.org/) 20.19 o superior de la rama 20, o 22.12 o superior, y [pnpm](https://pnpm.io/es/installation).
+
 1. Clona el repositorio:
    ```bash
    git clone https://github.com/NikoMalek/payday.git
@@ -28,15 +30,21 @@ Es una aplicación simple pero práctica, que permite a los usuarios ver cuánto
    ```
 3. Instala las dependencias:
    ```bash
-   npm install
+   pnpm install
    ```
 
 ## Uso 🚀
 
 Para iniciar la aplicación localmente, ejecuta el siguiente comando:
 ```bash
-npm run start
+pnpm dev
 ```
+
+Otros comandos:
+
+* `pnpm typecheck`: revisa los tipos de TypeScript.
+* `pnpm build`: compila la aplicación en `dist/`.
+* `pnpm preview`: sirve localmente lo compilado.
 
 También puedes ver la aplicación desplegada en Vercel [aquí](https://payday-peach.vercel.app/).
 
@@ -50,6 +58,7 @@ También puedes ver la aplicación desplegada en Vercel [aquí](https://payday-p
 ## Dependencias Principales 📦
 
 * React ⚛️
+* TypeScript 🔷
 * Vite ⚡
 * TailwindCSS 🌊
 

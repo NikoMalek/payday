@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react'
 import { CalendarDays } from 'lucide-react'
-import React from 'react'
 import { DateSelector } from './selector-fecha'
 
 export default function ContadorDias() {
@@ -73,7 +72,7 @@ export default function ContadorDias() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
       <DateSelector 
-        onDateSelect={(date,displayText, name) => {
+        onDateSelect={(date, _displayText, name) => {
           setTargetDate(date);
           setEventName(name);
         }}
