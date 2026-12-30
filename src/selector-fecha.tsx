@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from 'react';
-import { Calendar, X, Menu } from 'lucide-react';
+import { useState } from 'react';
+import { X, Menu } from 'lucide-react';
 
 interface DateSelectorProps {
   onDateSelect: (date: Date, displayText: string, name: string) => void;

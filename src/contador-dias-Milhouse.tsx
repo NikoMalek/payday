@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react'
-import React from 'react'
 import { DateSelector } from './selector-fecha'
 
 export default function MillhouseCountdown() {
